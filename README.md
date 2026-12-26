@@ -5,7 +5,7 @@ Hech qanday tashqi kutubxona talab qilmaydi — faqat **Python 3** standart kutu
 
 ## Imkoniyatlari
 
-- Kanal va guruhlarni avtomatik ulash (bot admin qilib qoʻshilganda) yoki `@username` / forward orqali qoʻlda ulash
+- Kanal va guruhlarni avtomatik ulash (bot admin qilib qoʻshilganda) yoki `@username` / forward orqali qoʻlda ulash..
 - Har bir kanal/guruh uchun alohida sozlamalar:
   - Yoqish / oʻchirish
   - Tayyor emoji toʻplamlari (Ommabop, Pozitiv, Qiziqarli, Yangiliklar, Faqat like, Faqat yurak) yoki **oʻz emojilarini kiritish**
